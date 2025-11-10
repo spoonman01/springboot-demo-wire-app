@@ -1,0 +1,58 @@
+# Ignore Gradle project-specific cache directory
+.gradle
+
+# Ignore Gradle build output directory
+build
+
+# Ignore Core-crypto directory
+cryptography
+lib/cryptography
+
+# Ignore Storage directory content but keep the directory
+storage/*
+!storage/.gitkeep
+
+# Ignore IntelliJ IDEA project files
+.idea
+*.iml
+*.ipr
+*.iws
+
+# Ignore local environment/properties files
+.env
+
+# Ignore Gradle generated folder
+.kotlin
+
+# Ignore Kotlin specific files
+*.class
+*.jar
+*.war
+*.ear
+*.apk
+*.dex
+*.so
+*.o
+*.a
+*.lib
+*.hprof
+*.log
+*.swp
+*.swo
+*.tmp
+*.pid
+*.seed
+*.orig
+
+# Ignore SQLite database
+*.db
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+
+# Exceptions
+!/gradle/wrapper/gradle-wrapper.jar
+
+# Allow automatic IntelliJ's automatic copyright
+!.idea/copyright/**
